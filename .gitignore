@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.claude/
+# regenerable inputs and caches (fetch + past.py + build.py rebuild them)
+/official-papers/
+/past/
+/build/
+/build-cache/
+/text/
+*.log
+*_log.txt

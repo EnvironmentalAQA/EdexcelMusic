@@ -1,0 +1,3211 @@
+[
+ {
+  "paper": "03",
+  "series": "AS17",
+  "label": "AS (8MU0) June 2017",
+  "qp": "EDX-9MU0-03-QP-AS17.pdf",
+  "ms": "EDX-9MU0-03-MS-AS17.pdf",
+  "er": null,
+  "total": 120,
+  "items": [
+   {
+    "id": "03-AS17-01",
+    "q": 1,
+    "marks": 11,
+    "essay": false,
+    "stem": "Bach: Ein feste Burg ist unser Gott , movement I Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Identify the first vocal part to enter. A Alto B Bass C Soprano D Tenor"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Describe the vocal melody in bars 1 to 2."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the melodic interval heard in the Soprano part at:"
+     },
+     {
+      "part": "c(i)",
+      "marks": 1,
+      "text": "bar 8 beat 1 to 2"
+     },
+     {
+      "part": "c(ii)",
+      "marks": 0,
+      "text": "bar 8 beat 2 to 3"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the key at bar 11."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Name the instrument that enters at the start of bar 12."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the texture from bar 16 beat 3 to the end of the excerpt."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-AS17-01.png",
+    "size": [
+     774,
+     2164
+    ],
+    "ms_page": 5,
+    "ms_img": "03-AS17-01-ms.png",
+    "ms_size": [
+     703,
+     1226
+    ]
+   },
+   {
+    "id": "03-AS17-02",
+    "q": 2,
+    "marks": 13,
+    "essay": false,
+    "stem": "Debussy: Estampes No.1 ‘Pagodes’ Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name the harmonic device heard in the bass in bars 1 to 10."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Identify two words or phrases from the list below that describe the melodic line heard in the right hand in bar 4. A Ascending B Chromatic C Minor key D Scalic E Staccato F Three-note motif"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify a bar between 1 and 10 where the tempo becomes slower. Bar"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "State two ways in which the right hand melody in bar 11 differs from that in bar 3. 1 2"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Name the device heard in bars 15 to 22."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the rhythm and texture heard in bars 23 to 26."
+     },
+     {
+      "part": "g",
+      "marks": 3,
+      "text": "Explain how the influence of Javanese gamelan is heard in this excerpt."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-AS17-02.png",
+    "size": [
+     774,
+     2293
+    ],
+    "ms_page": 7,
+    "ms_img": "03-AS17-02-ms.png",
+    "ms_size": [
+     703,
+     1128
+    ]
+   },
+   {
+    "id": "03-AS17-03",
+    "q": 3,
+    "marks": 12,
+    "essay": false,
+    "stem": "Courtney Pine: Back in the Day – ‘Lady Day and (John Coltrane)’ Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name the section from bars 1–4."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Identify two words or phrases from the list below that describe the vocal melody in bars 3 to 4 (2nd time). A Ascending B Blue note C Major key D Riff E Syllabic F Vocalisation"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Name the section which starts at bar 5."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "State two ways in which the vocal melody of bars 9 to 11 differs from the vocal melody of bars 5 to 7. 1 2"
+     },
+     {
+      "part": "e(i)",
+      "marks": 1,
+      "text": "Name the instrument that plays between the vocal phrases."
+     },
+     {
+      "part": "e(ii)",
+      "marks": 2,
+      "text": "Describe the music played by this instrument."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Identify the bar where the following are found: Bar number A subdominant chord / F 7 begins for 4 bars A bar of chord Gm 7 A bar of chord Fm 7"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-AS17-03.png",
+    "size": [
+     774,
+     1476
+    ],
+    "ms_page": 9,
+    "ms_img": "03-AS17-03-ms.png",
+    "ms_size": [
+     703,
+     829
+    ]
+   },
+   {
+    "id": "03-AS17-04",
+    "q": 4,
+    "marks": 9,
+    "essay": false,
+    "stem": "Listen to Track 4 of the CD.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": "Harmonic feature",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Complete the melody in bars 2 to 3. Listen to Track 5 of the CD. The written music given below contains three errors."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Identify the errors by writing a correct version of the melody on the stave below. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "03-AS17-04.png",
+    "size": [
+     774,
+     955
+    ],
+    "ms_page": 10,
+    "ms_img": "03-AS17-04-ms.png",
+    "ms_size": [
+     703,
+     536
+    ]
+   },
+   {
+    "id": "03-AS17-05",
+    "q": 5,
+    "marks": 15,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "INSTRUMENTAL MUSIC Listen to Track 6 of the CD. Discuss how this piece is characteristic of 19th century chamber music, giving musical reasons for your answer. Relate your discussion to other relevant works. These may include set works, wider listening or other music. You must answer either (a) INSTRUMENTAL MUSIC or (b) MUSIC FOR FILM or (c) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "03-AS17-05.png",
+    "size": [
+     774,
+     3548
+    ],
+    "ms_page": 11,
+    "ms_img": "03-AS17-05-ms.png",
+    "ms_size": [
+     703,
+     1772
+    ]
+   },
+   {
+    "id": "03-AS17-06",
+    "q": 6,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 20,
+      "text": "INSTRUMENTAL MUSIC Discuss the use of melody and harmony in Vivaldi’s Concerto in D minor, Op. 3 No. 11. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 20,
+      "text": "MUSIC FOR FILM Discuss the use of melody and rhythm (including metre) in the music you have studied from Danny Elfman’s Batman Returns . Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 20,
+      "text": "NEW DIRECTIONS Discuss the use of sonority in Kaija Saariaho’s Petals for Violoncello and Live Electronics. Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "03-AS17-06.png",
+    "size": [
+     774,
+     4954
+    ],
+    "ms_page": 14,
+    "ms_img": "03-AS17-06-ms.png",
+    "ms_size": [
+     703,
+     3106
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "AS18",
+  "label": "AS (8MU0) June 2018",
+  "qp": "EDX-9MU0-03-QP-AS18.pdf",
+  "ms": "EDX-9MU0-03-MS-AS18.pdf",
+  "er": null,
+  "total": 120,
+  "items": [
+   {
+    "id": "03-AS18-01",
+    "q": 1,
+    "marks": 13,
+    "essay": false,
+    "stem": "Bach, Ein feste Burg ist unser Gott , BWV 80: movement 2. Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Name the two types of voice singing in this excerpt."
+     },
+     {
+      "part": "b(i)",
+      "marks": 1,
+      "text": "Identify the chord heard in the second half of bar 2."
+     },
+     {
+      "part": "b(ii)",
+      "marks": 1,
+      "text": "Identify the chord heard in the first half of bar 3."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the cadence heard at bar 8 (beat 4) to bar 9 (beat 1)."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Compare the two vocal parts heard in bars 9 to 14 by giving one similarity and two differences. Similarity Difference 1 Difference 2"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Identify two keys through which the music passes, between bar 12 and bar 15."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the texture in this excerpt."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-AS18-01.png",
+    "size": [
+     774,
+     1233
+    ],
+    "ms_page": 4,
+    "ms_img": "03-AS18-01-ms.png",
+    "ms_size": [
+     725,
+     1295
+    ]
+   },
+   {
+    "id": "03-AS18-02",
+    "q": 2,
+    "marks": 11,
+    "essay": false,
+    "stem": "Rachel Portman, The Duchess : ‘Mistake of your life’ Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Identify the harmonic device heard in the lower string parts in bars 1 to 18."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the percussion instrument that is playing in bars 1 to 18."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Compare bars 43 to 59 with bars 19 to 34 by giving one similarity and two differences. Similarity Difference 1 Difference 2"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the type of non-harmonic note that is frequently heard in the melody from bar 35 to bar 42."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Describe the tonality of this excerpt."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "This music accompanies a scene in the film in which the Duchess realises her marriage to the Duke was a terrible mistake. Identify three features from the list below that Portman uses to make the music suitable for this scene. A Accented passing notes B Atonality C Diminished 7th chord D Full orchestra E Mainly consonant F Mainly quiet dynamics G Major key H Motor rhythms I Repeated motif J Triple metre"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-AS18-02.png",
+    "size": [
+     774,
+     1455
+    ],
+    "ms_page": 5,
+    "ms_img": "03-AS18-02-ms.png",
+    "ms_size": [
+     725,
+     1249
+    ]
+   },
+   {
+    "id": "03-AS18-03",
+    "q": 3,
+    "marks": 12,
+    "essay": false,
+    "stem": "Cage, Three Dances for two prepared pianos: No.1 Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Identify three features of the rhythm in this excerpt. 1 2 3"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe two different types of texture heard in the excerpt. 1 2"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify which of the following rhythms is heard in bar 11 and bar 21. A B C D"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Explain how the pianos have been prepared to create the timbres heard in this piece."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify a feature of this music that makes it suitable for dance."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Identify three features from the list below that can be heard in this excerpt showing that it is representative of the experimental music that was being composed in the middle of the 20th century. A Aleatoric B Complex rhythms C Exploration of sonority D Influence from other cultures E Modality F Neo-classicism G Parallel triads H Serialism I Use of electronics J Use of piano"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-AS18-03.png",
+    "size": [
+     774,
+     1488
+    ],
+    "ms_page": 7,
+    "ms_img": "03-AS18-03-ms.png",
+    "ms_size": [
+     725,
+     1513
+    ]
+   },
+   {
+    "id": "03-AS18-04",
+    "q": 4,
+    "marks": 9,
+    "essay": false,
+    "stem": "Listen to Track 4 of the CD .",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Complete the melody in bars 1 and 2. \u0003\u0003 \u0001 \u0001\u0001 \u0004 \u0004 \u0004 \u0001\u0002\u0003\u0004\u0002\u0005 \u0002 \u0005 \u0004 \u0004 \u0004 \u0004 \u0004 Listen to Track 5 of the CD. The written music given below contains three errors."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Identify the errors by writing a correct version of the melody on the stave below. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "03-AS18-04.png",
+    "size": [
+     774,
+     703
+    ],
+    "ms_page": 9,
+    "ms_img": "03-AS18-04-ms.png",
+    "ms_size": [
+     725,
+     651
+    ]
+   },
+   {
+    "id": "03-AS18-05",
+    "q": 5,
+    "marks": 15,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "INSTRUMENTAL MUSIC Listen to Track 6 of the CD. Discuss how this piece is characteristic of the Baroque concerto, giving musical reasons for your answer. Relate your discussion to other relevant works. These may include set works, wider listening or other music. You must answer either (a) VOCAL MUSIC or (b) INSTRUMENTAL MUSIC or (c) POPULAR MUSIC AND JAZZ EITHER"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "03-AS18-05.png",
+    "size": [
+     774,
+     2499
+    ],
+    "ms_page": 10,
+    "ms_img": "03-AS18-05-ms.png",
+    "ms_size": [
+     725,
+     1452
+    ]
+   },
+   {
+    "id": "03-AS18-06",
+    "q": 6,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 20,
+      "text": "VOCAL MUSIC Evaluate Mozart’s treatment of word setting and tonality in The Magic Flute Act One No. 4 (Recitative and Aria ‘O zittre nicht, mein lieber Sohn!’). Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 20,
+      "text": "INSTRUMENTAL MUSIC Evaluate Clara Schumann’s use of structure and tonality in Piano Trio in G minor, Op. 17: movement 1. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 20,
+      "text": "POPULAR MUSIC AND JAZZ Evaluate the use of performing forces and structure in ‘Cloudbusting’ and ‘Under Ice’ from Kate Bush’s album Hounds of Love . Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer Question 6(a) put a cross in the box . If you answer Question 6(b) put a cross in the box . If you answer Question 6(c) put a cross in the box ."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "03-AS18-06.png",
+    "size": [
+     774,
+     4277
+    ],
+    "ms_page": 12,
+    "ms_img": "03-AS18-06-ms.png",
+    "ms_size": [
+     725,
+     2711
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "AS19",
+  "label": "AS (8MU0) June 2019",
+  "qp": "EDX-9MU0-03-QP-AS19.pdf",
+  "ms": "EDX-9MU0-03-MS-AS19.pdf",
+  "er": null,
+  "total": 120,
+  "items": [
+   {
+    "id": "03-AS19-01",
+    "q": 1,
+    "marks": 13,
+    "essay": false,
+    "stem": "Clara Wieck-Schumann, Piano Trio in G minor, Op. 17: movement 1 Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Identify the two sections heard by completing the following sentence: The excerpt consists of the end of the section and the beginning of the ."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Describe the bass line of the piano part in bars 10 and 11."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Name the harmonic device heard in the cello part from bar 6 beat 3 to bar 15."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the melodic interval between the two violin notes in bar 12."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the cadence heard at bar 15 beat 4 to bar 16 beat 1."
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "The music played by the violin in bar 16 to bar 19 beat 3 is played elsewhere by another instrument. Identify the bars in this excerpt where this occurs. Bar to bar beat 3"
+     },
+     {
+      "part": "g",
+      "marks": 3,
+      "text": "Describe three features of this music that are typical of the period in which it was written."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-AS19-01.png",
+    "size": [
+     774,
+     2164
+    ],
+    "ms_page": 5,
+    "ms_img": "03-AS19-01-ms.png",
+    "ms_size": [
+     703,
+     1093
+    ]
+   },
+   {
+    "id": "03-AS19-02",
+    "q": 2,
+    "marks": 12,
+    "essay": false,
+    "stem": "Mozart, The Magic Flute : Act 1, No. 5 (Quintet) Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Name the two voice types singing in the excerpt."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the word that best describes the tempo. A Adagio B Allegro C Largo D Prestissimo"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Describe the music in bar 2."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Name the instrument that doubles the voice in bar 3 to bar 7."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Compare the vocal line in bar 3 to bar 4 with the vocal line in bar 7 to bar 8."
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Identify the chords heard in bar 7 and bar 8. Bar 7 chord Bar 8 chord"
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "Identify the cadence at bar 18 beat 4 to bar 19 beat 1."
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "Identify the word that best describes the texture between the vocal parts in bar 19 to bar 24. A Antiphonal B Heterophonic C Imitative D Polyphonic"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-AS19-02.png",
+    "size": [
+     774,
+     2293
+    ],
+    "ms_page": 7,
+    "ms_img": "03-AS19-02-ms.png",
+    "ms_size": [
+     703,
+     1488
+    ]
+   },
+   {
+    "id": "03-AS19-03",
+    "q": 3,
+    "marks": 11,
+    "essay": false,
+    "stem": "Danny Elfman, Batman Returns : Birth of a Penguin Part I Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe how the following instruments are used in the first two bars. Pipe organ Timpani French horn"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Name the instrument playing the printed music in bar 11 to bar 12."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the chord heard in bar 13."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the time signature in bar 14."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Identify two playing techniques that are used by the strings in this excerpt."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Explain how Elfman has created a sinister mood in this music."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "03-AS19-03.png",
+    "size": [
+     774,
+     1112
+    ],
+    "ms_page": 9,
+    "ms_img": "03-AS19-03-ms.png",
+    "ms_size": [
+     703,
+     1047
+    ]
+   },
+   {
+    "id": "03-AS19-04",
+    "q": 4,
+    "marks": 9,
+    "essay": false,
+    "stem": "Listen to Track 4 of the CD.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Complete the melody in bars 2 and 3. Listen to Track 5 of the CD. The written music given below contains three errors."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Identify the errors by writing a correct version of the melody on the stave below. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "03-AS19-04.png",
+    "size": [
+     774,
+     1254
+    ],
+    "ms_page": 10,
+    "ms_img": "03-AS19-04-ms.png",
+    "ms_size": [
+     703,
+     696
+    ]
+   },
+   {
+    "id": "03-AS19-05",
+    "q": 5,
+    "marks": 15,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 15,
+      "text": "NEW DIRECTIONS Listen to Track 6 of the CD. Discuss how this piece is characteristic of instrumental music composed in the 20th century, referring to organisation of pitch, tonality and sonority, giving musical reasons for your answer. Relate your discussion to other relevant works. These may include set works, wider listening or other music. You must answer either (a) VOCAL MUSIC or (b) POPULAR MUSIC AND JAZZ or (c) FUSIONS EITHER"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "03-AS19-05.png",
+    "size": [
+     774,
+     3565
+    ],
+    "ms_page": 11,
+    "ms_img": "03-AS19-05-ms.png",
+    "ms_size": [
+     703,
+     1349
+    ]
+   },
+   {
+    "id": "03-AS19-06",
+    "q": 6,
+    "marks": 60,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 20,
+      "text": "Vocal Music Discuss the use of melody and texture in J. S. Bach’s Cantata, Ein feste Burg , BWV 80: Movements 1 and 2. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 20,
+      "text": "Popular Music and Jazz Discuss the use of melody and harmony in Courtney Pine’s ‘Inner state (of mind)’. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 20,
+      "text": "Fusions Discuss the use of sonority and texture in Debussy’s Estampes : Nos. 1 and 2 (‘Pagodes’ and ‘La soirée dans Grenade’). Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "03-AS19-06.png",
+    "size": [
+     774,
+     5158
+    ],
+    "ms_page": 13,
+    "ms_img": "03-AS19-06-ms.png",
+    "ms_size": [
+     703,
+     2755
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "EDX-9MU0-03-QP-JUN18.pdf",
+  "ms": "EDX-9MU0-03-MS-JUN18.pdf",
+  "er": "EDX-9MU0-03-ER-JUN18.pdf",
+  "total": 160,
+  "items": [
+   {
+    "id": "03-JUN18-01",
+    "q": 1,
+    "marks": 14,
+    "essay": false,
+    "stem": "Beatles, Revolver: I Want to Tell You Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name the recording technique used at the start of the excerpt."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Identify three words or phrases from the list below that describe the harmony in bars 1 to 4. A Added 6th chords B Alternating chords C Augmented 6th D Circle of fifths E Diminished 7th F Dominant pedal G Imperfect cadence H sus4 I Tonic pedal"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Compare the vocal parts in bars 10 to 15 with bars 5 to 9 by giving one similarity and one difference."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Describe the harmony in bars 10 to 13."
+     },
+     {
+      "part": "e(i)",
+      "marks": 1,
+      "text": "Name the section that starts at bar 5."
+     },
+     {
+      "part": "e(ii)",
+      "marks": 1,
+      "text": "Name the section that starts at bar 27."
+     },
+     {
+      "part": "f",
+      "marks": 4,
+      "text": "Describe the melody and rhythm from bars 27 to 34."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-JUN18-01.png",
+    "size": [
+     774,
+     1387
+    ],
+    "ms_page": 5,
+    "ms_img": "03-JUN18-01-ms.png",
+    "ms_size": [
+     725,
+     1768
+    ]
+   },
+   {
+    "id": "03-JUN18-02",
+    "q": 2,
+    "marks": 15,
+    "essay": false,
+    "stem": "Familia Valera Miranda, Caña quema: Alla vá candela Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Name two percussion instruments used in this piece."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Describe the cuatro solo from bars 5 to 15."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Name the chords heard in the following bars: bar 29 bar 30"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Name the section starting at bar 39."
+     },
+     {
+      "part": "e",
+      "marks": 4,
+      "text": "Describe four musical changes in this new section starting at bar 39."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Explain three ways in which this piece is typical of Cuban music."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "03-JUN18-02.png",
+    "size": [
+     774,
+     1053
+    ],
+    "ms_page": 7,
+    "ms_img": "03-JUN18-02-ms.png",
+    "ms_size": [
+     725,
+     1655
+    ]
+   },
+   {
+    "id": "03-JUN18-03",
+    "q": 3,
+    "marks": 13,
+    "essay": false,
+    "stem": "Vivaldi, Concerto in D minor, Op. 3 No. 11: Allegro Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name the interval between the first two notes at the start."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the music played by the cello in bar 4 to bar 6 beat 2."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Name the cadence in bars 13 to 14."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Describe the melody in bar 15 beat 4 to bar 19 beat 3."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Name the harmonic device in bars 23 to 26."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the texture in this excerpt."
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "Describe the use of tonality in this excerpt."
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "Identify the year when this music was first published. A 1701 B 1711 C 1721 D 1741"
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "03-JUN18-03.png",
+    "size": [
+     774,
+     1277
+    ],
+    "ms_page": 9,
+    "ms_img": "03-JUN18-03-ms.png",
+    "ms_size": [
+     725,
+     1460
+    ]
+   },
+   {
+    "id": "03-JUN18-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4 of the CD. Complete the melody from bar 2 (beat 3) to bar 4 (beat 2). j 34 b Œ œ œ œ œ œ & œ œ œ œ œb œ ™ Write your answers in the spaces provided."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "03-JUN18-04.png",
+    "size": [
+     774,
+     385
+    ],
+    "ms_page": 11,
+    "ms_img": "03-JUN18-04-ms.png",
+    "ms_size": [
+     725,
+     447
+    ]
+   },
+   {
+    "id": "03-JUN18-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Instrumental Music Listen to Track 5 of the CD. This music was composed to depict scenes from the life of a heroic character. Discuss how the composer used musical elements and language to meet this intention. Relate your discussion to other relevant works. These may include set works, wider listening or other music. You must answer ONE of the following: (a) VOCAL MUSIC or (b) MUSIC FOR FILM or (c) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "03-JUN18-05.png",
+    "size": [
+     774,
+     3077
+    ],
+    "ms_page": 12,
+    "ms_img": "03-JUN18-05-ms.png",
+    "ms_size": [
+     725,
+     2039
+    ]
+   },
+   {
+    "id": "03-JUN18-06",
+    "q": 6,
+    "marks": 90,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "VOCAL MUSIC Discuss Vaughan Williams’ use of melody, texture and sonority (including vocal timbres and instrumental techniques) in On Wenlock Edge No. 1: On Wenlock Edge . Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "MUSIC FOR FILM Discuss Herrmann’s use of melody, harmony and texture in Prelude, The Murder (Shower Scene) and The Toys from Psycho . Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Cage’s use of rhythm, structure and sonority in Three Dances for Two Prepared Pianos: No. 1 . Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer Part (a) put a cross in the box . If you answer Part (b) put a cross in the box . If you answer Part (c) put a cross in the box ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "03-JUN18-06.png",
+    "size": [
+     774,
+     4593
+    ],
+    "ms_page": 15,
+    "ms_img": "03-JUN18-06-ms.png",
+    "ms_size": [
+     725,
+     3288
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "OCT20",
+  "label": "October 2020",
+  "qp": "EDX-9MU0-03-QP-OCT20.pdf",
+  "ms": "EDX-9MU0-03-MS-OCT20.pdf",
+  "er": "EDX-9MU0-03-ER-OCT20.pdf",
+  "total": 160,
+  "items": [
+   {
+    "id": "03-OCT20-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "Danny Elfman, Batman Returns : Birth of a Penguin Part I Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe three musical features in bars 1 to 2 which create suspense."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Name the melodic interval from the last beat of bar 1 to the first beat of bar 2."
+     },
+     {
+      "part": "c(i)",
+      "marks": 1,
+      "text": "Name the instrument which enters at bar 8."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 1,
+      "text": "Name the instrument which enters halfway through bar 11."
+     },
+     {
+      "part": "d(i)",
+      "marks": 1,
+      "text": "Identify the texture from bar 22 to 25."
+     },
+     {
+      "part": "d(ii)",
+      "marks": 2,
+      "text": "Describe the texture from bar 26 to 31."
+     },
+     {
+      "part": "e",
+      "marks": 3,
+      "text": "Describe the use of tonality in this excerpt."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-OCT20-01.png",
+    "size": [
+     774,
+     1163
+    ],
+    "ms_page": 5,
+    "ms_img": "03-OCT20-01-ms.png",
+    "ms_size": [
+     703,
+     1864
+    ]
+   },
+   {
+    "id": "03-OCT20-02",
+    "q": 2,
+    "marks": 15,
+    "essay": false,
+    "stem": "Berlioz, Symphonie Fantastique : Movement I Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Name the overall structure of this movement."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Name the section within this structure which starts at bar 1."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the instrument doubling the violin I melody in this excerpt."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Describe the melody in bars 1 to 8."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Compare the melody in bars 9 to 15 with bars 1 to 8."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Name the two melodic intervals. Bar 33 Bar 35"
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the texture of this excerpt."
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "Identify the year when this piece was composed. A 1810 B 1830 C 1850 D 1870"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-OCT20-02.png",
+    "size": [
+     774,
+     1472
+    ],
+    "ms_page": 7,
+    "ms_img": "03-OCT20-02-ms.png",
+    "ms_size": [
+     703,
+     2350
+    ]
+   },
+   {
+    "id": "03-OCT20-03",
+    "q": 3,
+    "marks": 15,
+    "essay": false,
+    "stem": "Anoushka Shankar, Breathing Under Water : Burn Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Name the melody instrument which plays in bar 1."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 3,
+      "text": "Describe the melody in bars 1 to 2."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Describe the melody in bars 9 to 12."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the section which starts at bar 17."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Identify two features from the list below that describe the harmony in this excerpt. A Circle of fifths B Diminished 7th chords C Dominant pedal D False relation E Imperfect cadence F Lack of cadences G Static harmony"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Name the instrument which enters at bar 25."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the popular music features which make this piece an example of fusion."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-OCT20-03.png",
+    "size": [
+     774,
+     1482
+    ],
+    "ms_page": 10,
+    "ms_img": "03-OCT20-03-ms.png",
+    "ms_size": [
+     703,
+     2288
+    ]
+   },
+   {
+    "id": "03-OCT20-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4 of the CD. Complete the melody in bars 1 to 3. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "03-OCT20-04.png",
+    "size": [
+     774,
+     389
+    ],
+    "ms_page": 15,
+    "ms_img": "03-OCT20-04-ms.png",
+    "ms_size": [
+     703,
+     498
+    ]
+   },
+   {
+    "id": "03-OCT20-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Vocal Music Listen to Track 5 of the CD. This music is a setting of the words “Kyrie eleison” which mean “Lord have mercy”. It is the opening of a large‑scale piece composed in the early Romantic period. The composer intended this music to have a direct emotional impact on listeners. He wrote, “From the heart – may it return to the heart!”. Discuss how the composer achieves this intention, giving musical reasons for your answer. Relate your discussion to other relevant works. These may include set works, wider listening or other music. You must answer either (a) VOCAL MUSIC or (b) POPULAR MUSIC AND JAZZ or (c) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "03-OCT20-05.png",
+    "size": [
+     774,
+     5018
+    ],
+    "ms_page": 16,
+    "ms_img": "03-OCT20-05-ms.png",
+    "ms_size": [
+     703,
+     2432
+    ]
+   },
+   {
+    "id": "03-OCT20-06",
+    "q": 6,
+    "marks": 90,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "VOCAL MUSIC Discuss Mozart’s use of harmony, tonality and texture in The Magic Flute , Act I No. 5 (Quintet). Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "POPULAR MUSIC AND JAZZ Discuss Courtney Pine’s use of melody, structure and sonority in Back in the Day : Inner State (of Mind). Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Stravinsky’s use of melody, rhythm (including tempo and metre) and sonority in The Rite of Spring : Ritual of Abduction. Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then mark your new answer with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "03-OCT20-06.png",
+    "size": [
+     774,
+     7549
+    ],
+    "ms_page": 20,
+    "ms_img": "03-OCT20-06-ms.png",
+    "ms_size": [
+     703,
+     2811
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "NOV21",
+  "label": "November 2021",
+  "qp": "EDX-9MU0-03-QP-NOV21.pdf",
+  "ms": "EDX-9MU0-03-MS-NOV21.pdf",
+  "er": "EDX-9MU0-03-ER-NOV21.pdf",
+  "total": 190,
+  "items": [
+   {
+    "id": "03-NOV21-01",
+    "q": 1,
+    "marks": 19,
+    "essay": false,
+    "stem": "Kate Bush, Hounds of Love : ‘And Dream of Sheep’ Listen to Track 1 of the CD and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe the texture and piano accompaniment at bars 1 to 7."
+     },
+     {
+      "part": "b(i)",
+      "marks": 1,
+      "text": "Identify the interval heard in the vocal melody at bar 4 beats 1 and 2."
+     },
+     {
+      "part": "b(ii)",
+      "marks": 1,
+      "text": "Identify the interval heard in the vocal melody at bar 4 beat 4."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Describe the vocal writing at bar 5 beat 2 to bar 7."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Identify the chords heard in bars 8 and 9. The first chord is indicated below. Bar 8 beats 1 and 2 E Bar 8 beats 3 and 4 Bar 9 beats 1 and 2 Bar 9 beats 3 and 4"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the chord heard at bar 13."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Name the cadence heard at bars 14 to 15."
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "Name the section starting at bar 15."
+     },
+     {
+      "part": "h",
+      "marks": 3,
+      "text": "Explain how drama is created at bars 22 to 24."
+     },
+     {
+      "part": "i",
+      "marks": 1,
+      "text": "Name the cadence heard at bars 25 to 26."
+     },
+     {
+      "part": "j",
+      "marks": 1,
+      "text": "Identify the year when this album was released. A 1975 B 1985 C 1995 D 2005"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "03-NOV21-01.png",
+    "size": [
+     774,
+     1991
+    ],
+    "ms_page": 5,
+    "ms_img": "03-NOV21-01-ms.png",
+    "ms_size": [
+     703,
+     2283
+    ]
+   },
+   {
+    "id": "03-NOV21-02",
+    "q": 2,
+    "marks": 11,
+    "essay": false,
+    "stem": "Claude Debussy, Estampes, No. 2 ‘La soirée dans Grenade’ Listen to Track 2 of the CD and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Describe the melody at bars 7 to 9."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the rhythm in bar 15."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Describe the harmony at bars 19 to 20."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the scale used at bars 23 to 28. A Chromatic B Harmonic minor C Melodic minor D Whole tone"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Describe the use of the piano in this excerpt."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "03-NOV21-02.png",
+    "size": [
+     774,
+     1165
+    ],
+    "ms_page": 8,
+    "ms_img": "03-NOV21-02-ms.png",
+    "ms_size": [
+     703,
+     1683
+    ]
+   },
+   {
+    "id": "03-NOV21-03",
+    "q": 3,
+    "marks": 12,
+    "essay": false,
+    "stem": "Vaughan Williams, On Wenlock Edge No. 3 ‘Is My Team Ploughing?’ Listen to Track 3 of the CD and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Describe the rhythm at bars 1 to 4."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the section which starts at bar 5."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the string instrument that enters at bar 9."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Describe the texture at bar 9 to bar 19 beat 1."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Identify the two melodic intervals in the vocal part. 1. Bar 15 beat 4 to bar 16 beat 1 2. Bar 17 beat 3 to bar 18 beat 2"
+     },
+     {
+      "part": "f",
+      "marks": 4,
+      "text": "Compare bars 19 and 20 with bars 1 to 4."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "03-NOV21-03.png",
+    "size": [
+     774,
+     1112
+    ],
+    "ms_page": 10,
+    "ms_img": "03-NOV21-03-ms.png",
+    "ms_size": [
+     703,
+     1406
+    ]
+   },
+   {
+    "id": "03-NOV21-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4 of the CD. Complete the melody in bars 2 to 5. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "03-NOV21-04.png",
+    "size": [
+     774,
+     405
+    ],
+    "ms_page": 11,
+    "ms_img": "03-NOV21-04-ms.png",
+    "ms_size": [
+     703,
+     496
+    ]
+   },
+   {
+    "id": "03-NOV21-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Instrumental Music Listen to Track 5 of the CD. This piece is an example of programme music by a 19th-century composer imagining the music of faraway countries. Discuss how the composer reflects this through their use of the musical elements. Relate your discussion to other relevant works which may include set works and other music. You must answer either (a) INSTRUMENTAL MUSIC or (b) MUSIC FOR FILM or (c) POPULAR MUSIC or (d) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "03-NOV21-05.png",
+    "size": [
+     774,
+     4082
+    ],
+    "ms_page": 12,
+    "ms_img": "03-NOV21-05-ms.png",
+    "ms_size": [
+     703,
+     2462
+    ]
+   },
+   {
+    "id": "03-NOV21-06",
+    "q": 6,
+    "marks": 120,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "INSTRUMENTAL MUSIC Discuss Berlioz’s use of tonality, structure and tempo, metre and rhythm in Symphonie Fantastique , Movement I. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "MUSIC FOR FILM Discuss Elfman’s use of melody, harmony and sonority in Batman Returns: ‘Birth of a Penguin Part II’. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "POPULAR MUSIC Discuss The Beatles’ use of melody, structure and texture in Revolver: ‘Eleanor Rigby’. Relate your discussion to other relevant works. These may include set works, wider listening or other music. OR"
+     },
+     {
+      "part": "d",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Saariaho’s use of melody, sonority and texture in Petals for Violoncello and Live Electronics. Relate your discussion to other relevant works. These may include set works, wider listening or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box . If you answer part (d) put a cross in the box ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "03-NOV21-06.png",
+    "size": [
+     774,
+     7857
+    ],
+    "ms_page": 15,
+    "ms_img": "03-NOV21-06-ms.png",
+    "ms_size": [
+     703,
+     3279
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "EDX-9MU0-03-QP-JUN22.pdf",
+  "ms": "EDX-9MU0-03-MS-JUN22.pdf",
+  "er": "EDX-9MU0-03-ER-JUN22.pdf",
+  "total": 190,
+  "items": [
+   {
+    "id": "03-JUN22-01",
+    "q": 1,
+    "marks": 16,
+    "essay": false,
+    "stem": "Clara Wieck-Schumann, Piano Trio in G minor, Op. 17: movement 1 Listen to Track 1 and refer to Excerpt 1 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe the melody at bars 1 to 4."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the cadence heard at bar 4."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Compare bars 9 to 12 with bars 1 to 4, noting the differences."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Explain how the composer creates excitement in bars 14 to 16."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the interval between the violin and cello at bar 17 beat 4 to bar 20 beat 3."
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Describe the texture at bar 23 beat 3 to bar 25."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "Identify the two melodic intervals heard in the violin part."
+     },
+     {
+      "part": "g(i)",
+      "marks": 1,
+      "text": "Bar 29 beat 4 to bar 30 beat 1"
+     },
+     {
+      "part": "g(ii)",
+      "marks": 1,
+      "text": "Bar 31 beat 4 to bar 32 beat 1"
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "Name the key in bar 31."
+     },
+     {
+      "part": "i",
+      "marks": 1,
+      "text": "Name the cadence heard in bars 33 to 34."
+     },
+     {
+      "part": "j",
+      "marks": 1,
+      "text": "Identify the year this piece was completed. A 1826 B 1836 C 1846 D 1856"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-JUN22-01.png",
+    "size": [
+     774,
+     1780
+    ],
+    "ms_page": 5,
+    "ms_img": "03-JUN22-01-ms.png",
+    "ms_size": [
+     703,
+     1885
+    ]
+   },
+   {
+    "id": "03-JUN22-02",
+    "q": 2,
+    "marks": 13,
+    "essay": false,
+    "stem": "Courtney Pine, Back in the Day : Love and affection Listen to Track 2 and refer to Excerpt 2 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Name the instrument playing the accompaniment in bars 1 to 12."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 2,
+      "text": "Describe the music played by this instrument at bars 1 to 4."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the melody at bar 5 to bar 7 beat 2."
+     },
+     {
+      "part": "c(i)",
+      "marks": 1,
+      "text": "Name the wind instrument that enters at bar 13."
+     },
+     {
+      "part": "c(ii)",
+      "marks": 3,
+      "text": "Describe the music played by this instrument in bars 13 to 15."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Describe the vocal melody and rhythm in bar 25 beat 3 to bar 28."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the year the album Back in the Day was released. A 1990 B 1995 C 2000 D 2005"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-JUN22-02.png",
+    "size": [
+     774,
+     1355
+    ],
+    "ms_page": 7,
+    "ms_img": "03-JUN22-02-ms.png",
+    "ms_size": [
+     703,
+     1212
+    ]
+   },
+   {
+    "id": "03-JUN22-03",
+    "q": 3,
+    "marks": 13,
+    "essay": false,
+    "stem": "Bernard Herrmann, Psycho : Prelude Listen to Track 3 and refer to Excerpt 3 in the resource booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Name the type of ensemble playing in this piece."
+     },
+     {
+      "part": "a(ii)",
+      "marks": 3,
+      "text": "Identify three playing techniques used in the excerpt."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the music of the first two bars."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the harmonic device heard in the cello and double bass at bar 3 beat 2 to bar 8."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Compare bars 11 to 14 to bars 5 to 8."
+     },
+     {
+      "part": "e",
+      "marks": 4,
+      "text": "Describe the melody at bars 37 to 44."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-JUN22-03.png",
+    "size": [
+     774,
+     1207
+    ],
+    "ms_page": 9,
+    "ms_img": "03-JUN22-03-ms.png",
+    "ms_size": [
+     703,
+     807
+    ]
+   },
+   {
+    "id": "03-JUN22-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4. Complete the melody in bars 2 to 4. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "03-JUN22-04.png",
+    "size": [
+     774,
+     393
+    ],
+    "ms_page": 11,
+    "ms_img": "03-JUN22-04-ms.png",
+    "ms_size": [
+     703,
+     460
+    ]
+   },
+   {
+    "id": "03-JUN22-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Music for Film Listen to Track 5. This piece is taken from a film soundtrack depicting the struggles of a heroic character taking on the enemy in a battle scene. Discuss how the composer reflects this through the use of musical elements. Relate your discussion to other relevant works which may include set works and other music. You must answer either (a) VOCAL MUSIC or (b) POPULAR MUSIC or (c) FUSIONS or (d) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "03-JUN22-05.png",
+    "size": [
+     774,
+     5103
+    ],
+    "ms_page": 12,
+    "ms_img": "03-JUN22-05-ms.png",
+    "ms_size": [
+     703,
+     2216
+    ]
+   },
+   {
+    "id": "03-JUN22-06",
+    "q": 6,
+    "marks": 120,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "VOCAL MUSIC Discuss J.S. Bach's use of melody, tonality and texture in Cantata, Ein feste Burg, BWV 80 : Movement 2. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "POPULAR MUSIC Discuss Kate Bush’s use of harmony, sonority and tempo, metre and rhythm in Hounds of Love : Under Ice. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "FUSIONS Discuss Anoushka Shankar’s use of melody, harmony and structure in Breathing Under Water: Easy. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "d",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Stravinsky’s use of harmony, texture and tempo, metre and rhythm in The Rite of Spring : The Augurs of Spring. Relate your discussion to other relevant works. These may include set works or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box . If you answer part (d) put a cross in the box ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "03-JUN22-06.png",
+    "size": [
+     774,
+     7825
+    ],
+    "ms_page": 15,
+    "ms_img": "03-JUN22-06-ms.png",
+    "ms_size": [
+     703,
+     2908
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "EDX-9MU0-03-QP-JUN23.pdf",
+  "ms": "EDX-9MU0-03-MS-JUN23.pdf",
+  "er": "EDX-9MU0-03-ER-JUN23.pdf",
+  "total": 190,
+  "items": [
+   {
+    "id": "03-JUN23-01",
+    "q": 1,
+    "marks": 16,
+    "essay": false,
+    "stem": "J. S. Bach, Cantata, Ein feste Burg , BWV 80: Movement 1 Listen to Track 1 and refer to Excerpt 1 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Identify three correct features of the vocal part in bar 1 beat 2 to bar 3 beat 1. A Bass voice B Chromatic C Cross rhythm D Diatonic E Leap of a 4th F Leap of a 7th G Syncopated H Tenor voice"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the bass line played by the continuo and cello in bars 1 to 2."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Describe the texture at bars 8 to 11."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the chord heard at bar 12 beats 1 to 2."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the order the voices enter at bars 13 to 19. A Alto, Soprano, Tenor, Bass B Alto, Tenor, Soprano, Bass C Tenor, Alto, Soprano, Bass D Tenor, Soprano, Alto, Bass"
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Describe the music of the vocal part in bar 13 beat 2 to bar 14 beat 3."
+     },
+     {
+      "part": "g",
+      "marks": 3,
+      "text": "Identify three features of this music that are typical of the time in which it was written referring to texture and sonority. A Chromatic B Continuo C Melody and accompaniment D Modal E Polyphonic F Small orchestra G Sonata form H String quartet"
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-JUN23-01.png",
+    "size": [
+     774,
+     1812
+    ],
+    "ms_page": 5,
+    "ms_img": "03-JUN23-01-ms.png",
+    "ms_size": [
+     703,
+     2227
+    ]
+   },
+   {
+    "id": "03-JUN23-02",
+    "q": 2,
+    "marks": 11,
+    "essay": false,
+    "stem": "Beatles, Revolver : Here, there and everywhere Listen to Track 2 and refer to Excerpt 2 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe the music of the lead vocal part in bar 1."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Identify the two chords heard in bar 3."
+     },
+     {
+      "part": "b(i)",
+      "marks": 0,
+      "text": "Beats 1 and 2"
+     },
+     {
+      "part": "b(ii)",
+      "marks": 0,
+      "text": "Beat 3"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Identify the melodic interval heard in the vocal part at the end of bar 10."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Identify the instruments heard in bars 12 to 19."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Name the cadence in bars 21 to 22."
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Explain how a darker mood is created in bar 22."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-JUN23-02.png",
+    "size": [
+     774,
+     1146
+    ],
+    "ms_page": 8,
+    "ms_img": "03-JUN23-02-ms.png",
+    "ms_size": [
+     703,
+     1669
+    ]
+   },
+   {
+    "id": "03-JUN23-03",
+    "q": 3,
+    "marks": 15,
+    "essay": false,
+    "stem": "Kaija Saariaho, Petals for Violoncello and Live Electronics Listen to Track 3 and refer to Excerpt 3 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Explain how a mysterious mood is created in stave 1."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the tempo, metre and rhythm in staves 1 and 2."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Describe how the music changes during stave 3."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Describe the melody of stave 4."
+     },
+     {
+      "part": "e",
+      "marks": 3,
+      "text": "Explain how electronics are used in this excerpt."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Identify the date this piece was composed. A 1978 B 1988 C 1998 D 2008"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-JUN23-03.png",
+    "size": [
+     774,
+     1441
+    ],
+    "ms_page": 10,
+    "ms_img": "03-JUN23-03-ms.png",
+    "ms_size": [
+     703,
+     2003
+    ]
+   },
+   {
+    "id": "03-JUN23-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4. Complete the melody in bar 2 beat 3 to bar 4 beat 3. BLANK PAGE QUESTIONS CONTINUE ON PAGE 10 Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     10
+    ],
+    "img": "03-JUN23-04.png",
+    "size": [
+     774,
+     406
+    ],
+    "ms_page": 13,
+    "ms_img": "03-JUN23-04-ms.png",
+    "ms_size": [
+     703,
+     488
+    ]
+   },
+   {
+    "id": "03-JUN23-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Vocal Music Listen to Track 5. This song has the title ‘Dawn’ and shows the composer’s appreciation of nature at this time of day. It captures the atmosphere moving from a calm and gentle start through to the awakening of the day. It was composed at the beginning of the 20th century. Discuss how the composer reflects this intention through the use of musical elements. Relate your discussion to other relevant works that may include set works and other music. Behold the Dawn, the fairest of all visions, Day’s glory now appears. Arise! For the night hath fled! Arise and greet the Dawn. Welcome her! Unveiled she now appeareth, All things greet her radiant smile. Borne by wingèd horse and car She steals across the sky. Child of heav’n arrayed in shining garments, Blushing maiden draw thou near: Sovran lady of earth and sky, We hail thee as our queen. Heav’n’s breath awakeneth creation, The sky is all aflame, Th’eastern Portals open wide. The Sun draws nigh. You must answer either (a) INSTRUMENTAL MUSIC or (b) MUSIC FOR FILM or (c) POPULAR MUSIC AND JAZZ or (d) FUSIONS EITHER"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "03-JUN23-05.png",
+    "size": [
+     774,
+     6161
+    ],
+    "ms_page": 14,
+    "ms_img": "03-JUN23-05-ms.png",
+    "ms_size": [
+     703,
+     2040
+    ]
+   },
+   {
+    "id": "03-JUN23-06",
+    "q": 6,
+    "marks": 120,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "INSTRUMENTAL MUSIC Discuss Clara Wieck-Schumann’s use of melody, texture and sonority in Piano Trio in G minor, Op. 17: movement 1. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "MUSIC FOR FILM Discuss Danny Elfman’s use of tonality, sonority and tempo, metre and rhythm in Batman Returns : Birth of a Penguin Part II. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "POPULAR MUSIC AND JAZZ Discuss the use of melody, harmony and structure in Courtney Pine’s Back in the Day : Lady Day and (John Coltrane). Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "d",
+      "marks": 30,
+      "text": "FUSIONS Discuss Debussy’s use of harmony, texture and tempo, metre and rhythm in Estampes : No. 1 (Pagodes). Relate your discussion to other relevant works. These may include set works or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a), put a cross in the box . If you answer part (b), put a cross in the box . If you answer part (c), put a cross in the box . If you answer part (d), put a cross in the box ."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "03-JUN23-06.png",
+    "size": [
+     774,
+     7860
+    ],
+    "ms_page": 17,
+    "ms_img": "03-JUN23-06-ms.png",
+    "ms_size": [
+     703,
+     3064
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "EDX-9MU0-03-QP-JUN24.pdf",
+  "ms": "EDX-9MU0-03-MS-JUN24.pdf",
+  "er": "EDX-9MU0-03-ER-JUN24.pdf",
+  "total": 190,
+  "items": [
+   {
+    "id": "03-JUN24-01",
+    "q": 1,
+    "marks": 14,
+    "essay": false,
+    "stem": "Berlioz, Symphonie Fantastique : Movement I Listen to Track 1 and refer to Excerpt 1 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Identify three features of the harmony and texture in bar 1. A Diminished 7th chord B Dominant 7th chord C Homophonic D Imitation E Octaves F Polyphonic G Suspension"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the chord heard at bar 4 beats 1 to 2."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Identify the two melodic intervals heard in the 1st violin part."
+     },
+     {
+      "part": "c(i)",
+      "marks": 0,
+      "text": "Bar 5 beats 1 to 2"
+     },
+     {
+      "part": "c(ii)",
+      "marks": 0,
+      "text": "Bar 5 beats 2 to 3"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the cadence heard at bars 9 to 10."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the cadence heard at bars 17 to 18."
+     },
+     {
+      "part": "f",
+      "marks": 3,
+      "text": "Explain how the composer creates sadness and uncertainty in bar 23."
+     },
+     {
+      "part": "g",
+      "marks": 3,
+      "text": "Describe how the excerpt is typical of music from the Romantic period."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-JUN24-01.png",
+    "size": [
+     774,
+     1430
+    ],
+    "ms_page": 4,
+    "ms_img": "03-JUN24-01-ms.png",
+    "ms_size": [
+     703,
+     1094
+    ]
+   },
+   {
+    "id": "03-JUN24-02",
+    "q": 2,
+    "marks": 15,
+    "essay": false,
+    "stem": "Elfman, Batman Returns : Batman vs the Circus Listen to Track 2 and refer to Excerpt 2 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Explain how the composer creates suspense in bars 1 to 3."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Identify the melodic interval heard in the trumpet part in bar 4 beats 1 to 2."
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Explain how the composer creates surprise at bar 7."
+     },
+     {
+      "part": "d",
+      "marks": 3,
+      "text": "Describe the rhythm at bars 13 to 17."
+     },
+     {
+      "part": "e",
+      "marks": 3,
+      "text": "Describe the music played by the violins in bar 25."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Identify the year the soundtrack to Batman Returns was released. A 1982 B 1992 C 2002 D 2012"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-JUN24-02.png",
+    "size": [
+     774,
+     1365
+    ],
+    "ms_page": 5,
+    "ms_img": "03-JUN24-02-ms.png",
+    "ms_size": [
+     703,
+     1630
+    ]
+   },
+   {
+    "id": "03-JUN24-03",
+    "q": 3,
+    "marks": 13,
+    "essay": false,
+    "stem": "Anoushka Shankar, Breathing Under Water : Burn Listen to Track 3 and refer to Excerpt 3 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Describe the texture in bars 1 to 6."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Identify the two melodic intervals heard in the violin part."
+     },
+     {
+      "part": "b(i)",
+      "marks": 0,
+      "text": "Bar 9 beat 4 to bar 10 beat 1"
+     },
+     {
+      "part": "b(ii)",
+      "marks": 0,
+      "text": "Bar 10 beat 3"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Describe how the music becomes more dramatic at bar 12 beat 4 to bar 16."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Name the section heard at bar 13."
+     },
+     {
+      "part": "e(i)",
+      "marks": 1,
+      "text": "Name the solo instrument heard at bar 19 beat 4 to bar 21."
+     },
+     {
+      "part": "e(ii)",
+      "marks": 2,
+      "text": "Describe the music of this solo."
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "Name the solo instrument heard at bar 22 beat 2 to bar 25."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-JUN24-03.png",
+    "size": [
+     774,
+     1279
+    ],
+    "ms_page": 7,
+    "ms_img": "03-JUN24-03-ms.png",
+    "ms_size": [
+     703,
+     1306
+    ]
+   },
+   {
+    "id": "03-JUN24-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4. Complete the melody in bars 2 to 4. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "03-JUN24-04.png",
+    "size": [
+     774,
+     359
+    ],
+    "ms_page": 8,
+    "ms_img": "03-JUN24-04-ms.png",
+    "ms_size": [
+     703,
+     526
+    ]
+   },
+   {
+    "id": "03-JUN24-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Fusions Listen to Track 5. This piece is taken from a collection of pieces called Stories of Spain and was composed in 1918. The composer was influenced by traditional Spanish music. The music represents a beautiful and peaceful garden in a region of southern Spain. Discuss how the composer reflects this scene through the use of musical elements. Relate your discussion to other relevant works that may include set works and other music. You must answer either (a) VOCAL MUSIC or (b) MUSIC FOR FILM or (c) POPULAR MUSIC AND JAZZ or (d) NEW DIRECTIONS"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "03-JUN24-05.png",
+    "size": [
+     774,
+     5073
+    ],
+    "ms_page": 9,
+    "ms_img": "03-JUN24-05-ms.png",
+    "ms_size": [
+     703,
+     2278
+    ]
+   },
+   {
+    "id": "03-JUN24-06",
+    "q": 6,
+    "marks": 120,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "VOCAL MUSIC Discuss Vaughan Williams’ use of harmony, structure and tempo, metre and rhythm in On Wenlock Edge : No. 3, Is my team ploughing? Relate your discussion to other relevant works. These may include set works or other music."
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "MUSIC FOR FILM Discuss Bernard Herrmann’s use of texture, sonority and tempo, metre and rhythm in Psycho: The Cellar. Relate your discussion to other relevant works. These may include set works or other music."
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "POPULAR MUSIC AND JAZZ Discuss Kate Bush’s use of melody, harmony and texture in Hounds of Love : And Dream of Sheep. Relate your discussion to other relevant works. These may include set works or other music."
+     },
+     {
+      "part": "d",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Stravinsky’s use of melody, texture and tonality in The Rite of Spring : Introduction. Relate your discussion to other relevant works. These may include set works or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box . If you answer part (d) put a cross in the box ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "03-JUN24-06.png",
+    "size": [
+     774,
+     7715
+    ],
+    "ms_page": 12,
+    "ms_img": "03-JUN24-06-ms.png",
+    "ms_size": [
+     703,
+     3092
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "03",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "EDX-9MU0-03-QP-JUN25.pdf",
+  "ms": "EDX-9MU0-03-MS-JUN25.pdf",
+  "er": "EDX-9MU0-03-ER-JUN25.pdf",
+  "total": 190,
+  "items": [
+   {
+    "id": "03-JUN25-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "Courtney Pine, Back in the Day : Inner State (of Mind) Listen to Track 1 and refer to Excerpt 1 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "Describe the music of the vocals at the start."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Describe the harmony at bars 2 to 9."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "Describe the melody of the vocal line at bars 10 to 13."
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Identify the two melodic intervals heard in the vocal part."
+     },
+     {
+      "part": "d(i)",
+      "marks": 0,
+      "text": "Bar 14 beat 4 to bar 15 beat 1"
+     },
+     {
+      "part": "d(ii)",
+      "marks": 0,
+      "text": "Bar 16 beat 2 to beat 3"
+     },
+     {
+      "part": "e",
+      "marks": 3,
+      "text": "Describe features of jazz influence in this excerpt."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "03-JUN25-01.png",
+    "size": [
+     774,
+     1161
+    ],
+    "ms_page": 4,
+    "ms_img": "03-JUN25-01-ms.png",
+    "ms_size": [
+     704,
+     1636
+    ]
+   },
+   {
+    "id": "03-JUN25-02",
+    "q": 2,
+    "marks": 12,
+    "essay": false,
+    "stem": "Bernard Herrmann, Psycho : Finale Listen to Track 2 and refer to Excerpt 2 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Describe the texture of bars 1 to 13."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Identify the following two melodic intervals."
+     },
+     {
+      "part": "b(i)",
+      "marks": 0,
+      "text": "Bar 2 beat 3 to bar 3 beat 1 in the viola"
+     },
+     {
+      "part": "b(ii)",
+      "marks": 0,
+      "text": "Bar 6 beat 3 to bar 7 beat 1 in the 2nd violin"
+     },
+     {
+      "part": "c",
+      "marks": 3,
+      "text": "Describe the music played by the 1st violins in bar 9 beat 3 to bar 14."
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Identify four features from the list below heard in bar 17 beat 3 to bar 19. A Diminished 7 th B Down bows C Fall of a 7 th D Fall of a 9 th E Fortissimo F Homophonic G Mezzo forte H Monophonic I Neapolitan 6 th J Polyphonic K Tremolo"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Identify the date this film soundtrack was released. A 1940 B 1950 C 1960 D 1970"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "03-JUN25-02.png",
+    "size": [
+     774,
+     1468
+    ],
+    "ms_page": 6,
+    "ms_img": "03-JUN25-02-ms.png",
+    "ms_size": [
+     704,
+     1482
+    ]
+   },
+   {
+    "id": "03-JUN25-03",
+    "q": 3,
+    "marks": 18,
+    "essay": false,
+    "stem": "Clara Wieck-Schumann, Piano Trio in G minor, Op. 17: movement 1 Listen to Track 3 and refer to Excerpt 3 in the Resource Booklet.",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a(i)",
+      "marks": 1,
+      "text": "Name the section from which this excerpt is taken. A Coda C Exposition"
+     },
+     {
+      "part": "a(ii)",
+      "marks": 1,
+      "text": "Identify which part of this section begins in bar 1 of this excerpt."
+     },
+     {
+      "part": "b(i)",
+      "marks": 4,
+      "text": "Describe the music in bar 1 beat 2 to bar 2 beat 4."
+     },
+     {
+      "part": "b(ii)",
+      "marks": 3,
+      "text": "Describe the music of the violin and cello in bars 3 and 4."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Name the cadence heard at bar 12 beat 4 to bar 13 beat 1."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Identify the chord heard at bar 15 beat 2."
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "Identify the following two melodic intervals."
+     },
+     {
+      "part": "e(i)",
+      "marks": 0,
+      "text": "Bar 25 beat 2 to 3 in the cello"
+     },
+     {
+      "part": "e(ii)",
+      "marks": 0,
+      "text": "Bar 26 beat 2 to 3 in the violin"
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "Explain how the composer generates excitement in bar 27 to bar 29 beat 1."
+     },
+     {
+      "part": "g",
+      "marks": 3,
+      "text": "Describe the use of tonality in the excerpt."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "03-JUN25-03.png",
+    "size": [
+     774,
+     1736
+    ],
+    "ms_page": 8,
+    "ms_img": "03-JUN25-03-ms.png",
+    "ms_size": [
+     704,
+     2339
+    ]
+   },
+   {
+    "id": "03-JUN25-04",
+    "q": 4,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Answer ALL questions. Write your answers in the spaces provided.",
+    "option": "D Recapitulation",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Listen to Track 4. Complete the melody in bars 2 to 3. Write your answers in the spaces provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "03-JUN25-04.png",
+    "size": [
+     774,
+     393
+    ],
+    "ms_page": 11,
+    "ms_img": "03-JUN25-04-ms.png",
+    "ms_size": [
+     704,
+     430
+    ]
+   },
+   {
+    "id": "03-JUN25-05",
+    "q": 5,
+    "marks": 20,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Music for Film Listen to Track 5. This excerpt, called the Final Confrontation, is taken from a film soundtrack. In this scene the main character is involved in a dramatic fight. Discuss how the composer reflects this through the use of musical elements. Relate your discussion to other relevant works which may include set works and other music. You must answer either (a) VOCAL MUSIC or (b) POPULAR MUSIC AND JAZZ or (c) FUSIONS or (d) NEW DIRECTIONS EITHER"
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "img": "03-JUN25-05.png",
+    "size": [
+     774,
+     5103
+    ],
+    "ms_page": 12,
+    "ms_img": "03-JUN25-05-ms.png",
+    "ms_size": [
+     704,
+     2340
+    ]
+   },
+   {
+    "id": "03-JUN25-06",
+    "q": 6,
+    "marks": 120,
+    "essay": false,
+    "stem": "",
+    "section": "B Write your answers in the spaces provided.",
+    "option": null,
+    "subs": [
+     {
+      "part": "a",
+      "marks": 30,
+      "text": "VOCAL MUSIC Discuss Vaughan Williams’ use of melody, harmony and texture in On Wenlock Edge : No. 5 Bredon Hill. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "b",
+      "marks": 30,
+      "text": "POPULAR MUSIC AND JAZZ Discuss The Beatles’ use of harmony, structure and sonority in Revolver : I want to tell you. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "c",
+      "marks": 30,
+      "text": "FUSIONS Discuss Debussy’s use of harmony, tonality and texture in Estampes : No. 2 La soirée dans Grenade. Relate your discussion to other relevant works. These may include set works or other music. OR"
+     },
+     {
+      "part": "d",
+      "marks": 30,
+      "text": "NEW DIRECTIONS Discuss Saariaho’s use of structure, sonority and tempo, metre and rhythm in Petals for Violoncello and Live Electronics . Relate your discussion to other relevant works. These may include set works or other music. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . If you answer part (a) put a cross in the box . If you answer part (b) put a cross in the box . If you answer part (c) put a cross in the box . If you answer part (d) put a cross in the box ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "03-JUN25-06.png",
+    "size": [
+     774,
+     7823
+    ],
+    "ms_page": 15,
+    "ms_img": "03-JUN25-06-ms.png",
+    "ms_size": [
+     704,
+     3503
+    ]
+   }
+  ]
+ }
+]
