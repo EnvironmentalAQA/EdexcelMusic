@@ -33,7 +33,7 @@ def html(s):
     return "".join(out)
 
 
-SYM_CHARS = "☐✓"
+SYM_CHARS = "☐✓♭♯♮‑"
 
 
 def pdf(s, size=11.0):
