@@ -187,7 +187,7 @@ CSS = r"""
 details.bsec{border:1px solid var(--line);border-left:5px solid var(--mc);border-radius:10px;padding:6px 12px;background:var(--card)}
 details.bsec summary{cursor:pointer}details.bsec summary label{cursor:pointer}
 .btopics{display:grid;grid-template-columns:repeat(2,1fr);gap:2px 16px;padding:8px 0 4px 22px}@media(max-width:760px){.btopics{grid-template-columns:1fr}}
-label.bt{display:flex;gap:6px;align-items:baseline;font-size:.93rem;cursor:pointer}label.bt .code{font-family:Outfit;font-weight:700;color:var(--mc);min-width:56px}
+label.bt{display:flex;gap:6px;align-items:baseline;font-size:.93rem;cursor:pointer}label.bt .code{font-family:var(--display);font-weight:700;color:var(--mc);min-width:56px}
 .brow{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:8px 0}
 .brow input[type=number]{width:80px;font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--input);color:var(--ink)}
 .bhead{margin-top:18px}.bq .markin{margin:-8px 0 14px 6px}

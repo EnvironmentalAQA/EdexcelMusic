@@ -7,6 +7,7 @@
 Inputs: bank/*.py (QUESTIONS, MCQS, NOTES), bank/topics.py, data/past.json + past/img + past/pdfdata
 (tools/past.py --crops --pdfdata), official-papers/ (tools/fetch_aqa.py).
 Output: site/  (never edit by hand)."""
+import copy
 import argparse, importlib, json, os, pkgutil, re, shutil, sys
 from collections import Counter, defaultdict
 
@@ -32,7 +33,15 @@ def load_bank():
         ms += getattr(mod, "MCQS", [])
         eqs += getattr(mod, "EQUATIONS", [])
         for n in getattr(mod, "NOTES", []):
-            notes[n.topic] = n
+            if n.topic in notes:                      # later files (notes_x_*) extend a topic's notes
+                old = notes[n.topic]
+                old.sections += n.sections
+                old.keys += [k for k in n.keys if k[0] not in {x[0] for x in old.keys}]   # no repeated key terms
+                old.mistakes += n.mistakes
+                if hasattr(old, "examples"):
+                    old.examples += getattr(n, "examples", [])
+            else:
+                notes[n.topic] = copy.deepcopy(n)     # copy: load_bank can run more than once
     balance_keys(ms)
     return qs, ms, notes, eqs
 
@@ -227,6 +236,11 @@ def main():
                 pdf.build_ms(base + "-MS.pdf", title, "Topic questions", tq, tm, footer=f"9MU0 topic {t['code']} mark scheme")
             pdfs = [("Topic questions (PDF)", f"pdf/topic/{s}-QP.pdf"), ("Mark scheme (PDF)", f"pdf/topic/{s}-MS.pdf")]
         open(os.path.join(SITE, "topic", f"{s}.html"), "w", encoding="utf-8").write(site.topic_page(t, tq, tm, tp, notes.get(s), pdfs))
+        if notes.get(s):                                   # top-level Notes section
+            os.makedirs(os.path.join(SITE, "notes"), exist_ok=True)
+            open(os.path.join(SITE, "notes", f"{s}.html"), "w", encoding="utf-8").write(site.notes_topic_page(t, notes[s]))
+        if t is TOPICS[-1]:
+            open(os.path.join(SITE, "notes.html"), "w", encoding="utf-8").write(site.notes_index_page(notes))
         per_topic[s] = {"q": len(tq), "m": len(tm), "past": len(tp), "notes": s in notes, "ids": [q.id for q in tq] + [m.id for m in tm] + [it["id"] for it in tp]}
         print(f"  {t['code']:8s} {s:24s} {len(tq):3d} Q {sum(q.marks for q in tq):4d} marks {len(tm):3d} MCQ {len(tp):3d} EDX {'notes' if s in notes else '-----'}")
 

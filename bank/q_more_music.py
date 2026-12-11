@@ -1,0 +1,37 @@
+"""More Question 5 practice: one unfamiliar-piece essay linked to each area of study, so every wider-listening topic has a question.
+Levels and AO3/AO4 indicative content as Pearson marks them."""
+from bank.helpers import E20
+
+QUESTIONS = [
+    E20("Q5-X1", "vocal-wider", "Schubert, ‘Erlkönig’ (D. 328, 1815)", "Schubert+Erlkonig",
+        "Evaluate how Schubert uses melody, harmony and the piano accompaniment to tell the story in ‘Erlkönig’, and compare it with a song from Vaughan Williams’s On Wenlock Edge.",
+        ["Romantic Lied setting Goethe’s ballad; one singer portrays narrator, father, son and the Erlking", "Vaughan Williams: song cycle, English folk influence, modal harmony, string quartet adds colour"],
+        ["Repeated-octave triplets in the piano depict the galloping horse and growing panic", "Each character has a distinct register and melodic style; the Erlking’s lines are sweet and major-key",
+         "The child’s cries rise in pitch with dissonance each time", "Through-composed structure; recitative ending when the child is dead",
+         "Comparison: dialogue in ‘Is my team ploughing?’ uses contrasting textures for the two voices", "Judgement on which is more dramatic, with reasons"]),
+    E20("Q5-X2", "instrumental-wider", "Mendelssohn, Piano Trio No. 1 in D minor, Op. 49: movement 1", "Mendelssohn+Piano+Trio+1+D+minor",
+        "Compare Mendelssohn’s use of melody, texture and structure in this movement with Clara Wieck-Schumann’s Piano Trio in G minor, movement 1.",
+        ["Both early Romantic piano trios in minor keys and in sonata form", "Mendelssohn (1839) and Clara Wieck-Schumann (1846) moved in the same Leipzig circle"],
+        ["Cello introduces the lyrical first subject over a syncopated piano accompaniment", "Virtuosic piano writing with running figures; Clara’s piano part also leads",
+         "Second subject in the relative major in both", "Development uses fragments of themes and imitation", "Balance between instruments compared", "Justified judgement"]),
+    E20("Q5-X3", "film-wider", "John Williams, Jaws (1975): main title", "John+Williams+Jaws+main+title",
+        "Evaluate how Williams creates tension in the Jaws main title, comparing his methods with Herrmann’s in Psycho.",
+        ["Hollywood orchestral score; Steven Spielberg; the shark rarely seen", "Herrmann: string-only Psycho score for Hitchcock"],
+        ["Two-note semitone ostinato (E–F) in the low strings that accelerates", "Crescendo and accelerando mirror the shark approaching", "Low register, tuba and brass stabs",
+         "Comparison: Herrmann’s ostinati and dissonant string chords; both use limited motifs for suspense", "Silence and sudden dynamics", "Judgement"]),
+    E20("Q5-X4", "popular-wider", "Queen, ‘Bohemian Rhapsody’ (1975)", "Queen+Bohemian+Rhapsody",
+        "Evaluate how Queen use structure, texture and studio techniques in ‘Bohemian Rhapsody’, comparing them with Kate Bush or The Beatles.",
+        ["1970s progressive rock; multi-section song without a repeated chorus", "Kate Bush’s ‘Hounds of Love’ and the Beatles’ Revolver also explore studio production"],
+        ["Sections: a cappella intro, ballad, guitar solo, operatic section, hard rock, coda", "Multi-tracked vocal harmonies building a choir effect", "Piano-led ballad texture; dense layered operatic section",
+         "Key and tempo changes between sections", "Comparison with tape loops in ‘Tomorrow Never Knows’ or layered vocals and Fairlight in Kate Bush", "Judgement"]),
+    E20("Q5-X5", "fusions-wider", "Ravel, Rapsodie espagnole: IV ‘Feria’", "Ravel+Rapsodie+espagnole+Feria",
+        "Compare how Ravel and Debussy (in ‘La soirée dans Grenade’) evoke Spain.",
+        ["French composers writing ‘Spanish’ music around 1900–1908", "Influence of Spanish dance rhythms and colour"],
+        ["Ravel: brilliant orchestration, castanets, tambourine, dance rhythms", "Debussy: habanera rhythm, guitar-like strumming figures on piano, Moorish augmented seconds",
+         "Both use modal colour and ostinato", "Contrast of orchestra versus solo piano sonority", "Structure as a sequence of scenes", "Judgement"]),
+    E20("Q5-X6", "new-directions-wider", "Cage, Sonatas and Interludes: Sonata V", "Cage+Sonatas+and+Interludes+Sonata+V",
+        "Evaluate Cage’s use of sonority and structure in this sonata, comparing it with Saariaho’s Petals.",
+        ["Prepared piano (screws, bolts, rubber inserted between strings), 1946–48", "Saariaho: cello with live electronics, 1988 – both transform an instrument’s timbre"],
+        ["Percussive, gamelan-like sounds from the preparations", "Binary structure with repeats (AABB)", "Rhythmic structure based on proportions",
+         "Comparison: Saariaho’s extended techniques and electronics create timbral change", "Silence and space", "Judgement"]),
+]

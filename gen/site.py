@@ -47,7 +47,7 @@ def ppills(papers):
 
 def page(title, body, depth=0, active="", hero="", extra_head=""):
     r = "../" * depth
-    nav = [("index.html", "Topics", "topics"), ("past.html", "Past papers", "past"), ("mocks.html", "Mock papers", "mocks"),
+    nav = [("index.html", "Topics", "topics"), ("notes.html", "Notes", "notes"), ("past.html", "Past papers", "past"), ("mocks.html", "Mock papers", "mocks"),
            ("builder.html", "Build a paper", "builder"), ("technique.html", "Exam technique", "technique"),
            ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
@@ -518,3 +518,41 @@ def builder_page(per_topic):
 
 def data_js(items):
     return "window.QDATA=" + json.dumps({"items": items}, ensure_ascii=False, separators=(",", ":")) + ";"
+
+
+# ----------------------------------------------------------------------------- notes section
+def notes_index_page(notes):
+    """Top-level Notes section: every topic that has notes, grouped under the specification's own headings."""
+    hero_ = hero("Revision notes", "Exam-focused notes for every topic in the specification: the content you need, how to word it for the marks, "
+                 "key terms, worked examples and where marks are lost.", None, f'<span class="pill">{len(notes)} topics</span>')
+    body, cur = "", None
+    for t in TOPICS:
+        n = notes.get(t["slug"])
+        if not n:
+            continue
+        if t["section"] != cur:
+            if cur is not None:
+                body += "</div>"
+            cur = t["section"]
+            body += f'<h2 class="nsec">{esc(cur)}</h2><div class="notes-grid">'
+        extra = len(getattr(n, "examples", []) or [])
+        meta = f'{len(n.sections)} sections' + (f' · {extra} worked example{"s" if extra != 1 else ""}' if extra else "") + (f' · {len(n.keys)} key terms' if n.keys else "")
+        body += f'<a class="ncard" href="notes/{t["slug"]}.html"><b>{esc(t["code"])} {esc(t["name"])}</b><span>{meta}</span></a>'
+    if cur is not None:
+        body += "</div>"
+    return page("Revision notes", body, 0, "notes", hero_)
+
+
+def notes_topic_page(t, note):
+    r = "../"
+    hero_ = hero(f'{esc(t["code"])} {esc(t["name"])}', "Revision notes · " + esc(t["section"]), [(r + "index.html", "Topics"), (r + "notes.html", "Notes")])
+    toc = '<div class="ntoc"><b>Contents:</b> ' + " ".join(f'<a href="#n{i}">{fmt(h)}</a>' for i, (h, _) in enumerate(note.sections, 1)) + "</div>"
+    html_ = notes_html(note)
+    i = [0]
+    def anchor(m):
+        i[0] += 1
+        return f'<h3 id="n{i[0]}">' if i[0] <= len(note.sections) else m.group(0)
+    html_ = re.sub(r"<h3>", anchor, html_)
+    links = (f'<p class="small nlinks"><a href="{r}topic/{t["slug"]}.html">Practice questions on this topic</a> · '
+             f'<a href="{r}practice.html?topic={t["slug"]}">Quick-fire this topic</a></p>')
+    return page(f'Notes: {t["name"]}', links + toc + html_, 1, "notes", hero_)
