@@ -119,19 +119,18 @@ input[type=search],select{font:inherit;padding:7px 10px;border:1px solid var(--l
 .hidden{display:none!important}.muted{color:var(--muted)}.small{font-size:.86rem}
 footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:.85rem}
 /* stanley-theme start */
-:root{--tile:#6a3d9a;--sym:"Mu";--num:"22";--display:Playfair Display,Inter,sans-serif;--paper:#efeef6;--line:#e1e4ee;--soft:#eceef5;--hero-bg:#0a0c13;
+:root{--tile:#6a3d9a;--display:Playfair Display,Inter,sans-serif;--paper:#efeef6;--line:#e1e4ee;--soft:#eceef5;--hero-bg:#0a0c13;
   --accent:#6a3d9a;--accent-2:#502e73;--accent-soft:#f2eef6;--ms:#f2eef6;--ms-line:#e1d8eb}
 [data-theme=dark]{--paper:#0f0d19;--card:#141222;--line:#251939;--soft:#1a1e2b;--input:#0f121b;--accent:#ad94c7;--accent-2:#bdaad3;--accent-soft:#1f1530;--ms:#1f1530;--ms-line:#251939}
 body{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px}
 h1,h2,h3,.brand,.num{font-family:var(--display);letter-spacing:-.015em}
 header.top{background:rgba(10,12,19,.9);-webkit-backdrop-filter:saturate(160%) blur(12px);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid color-mix(in oklab,var(--tile) 40%,transparent)}
 header.top .wrap{padding-top:8px;padding-bottom:8px}
-.brand{position:relative;gap:12px}.brand svg{display:none}
-.brand:before{content:var(--sym);display:grid;place-items:center;width:38px;height:38px;border-radius:10px;padding:3px 0 0 3px;font:700 17px/1 Space Grotesk,sans-serif;letter-spacing:-.02em;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.28);
+.brand{position:relative;gap:12px}
+.brand svg{display:block;box-sizing:border-box;width:38px;height:38px;padding:8px;border-radius:10px;color:#fff;flex:none;
   background:linear-gradient(145deg,color-mix(in oklab,var(--tile) 82%,#fff),var(--tile) 55%,color-mix(in oklab,var(--tile) 75%,#000));
   box-shadow:inset 0 1px 0 rgba(255,255,255,.25),inset 0 -2px 0 rgba(0,0,0,.2),0 6px 16px -8px var(--tile);transition:transform .22s}
-.brand:after{content:var(--num);position:absolute;left:5px;top:50%;margin-top:-15px;font:500 7px/1 JetBrains Mono,monospace;color:rgba(255,255,255,.85)}
-.brand:hover:before{transform:rotate(-6deg) scale(1.06)}
+.brand:hover svg{transform:rotate(-6deg) scale(1.06)}
 nav.main a{color:#c9cede;border-radius:999px;transition:background-color .15s,color .15s}
 nav.main a:hover{background:rgba(255,255,255,.08);color:#fff}
 nav.main a.on{background:color-mix(in oklab,var(--tile) 35%,transparent);color:#fff;box-shadow:inset 0 0 0 1px color-mix(in oklab,var(--tile) 60%,transparent)}
@@ -152,7 +151,7 @@ a.trow .code{font-family:JetBrains Mono,ui-monospace,monospace;font-weight:500;f
 [data-theme=dark] .btn:not(.ghost){color:#0b0d14!important}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (max-width:640px){.hero:after{width:100%;opacity:.18}}
-@media (prefers-reduced-motion:reduce){a.trow,.btn,.brand:before{transition:none}a.trow:hover,.btn:hover,.brand:hover:before{transform:none}}
+@media (prefers-reduced-motion:reduce){a.trow,.btn,.brand svg{transition:none}a.trow:hover,.btn:hover,.brand:hover svg{transform:none}}
 .hero h1{letter-spacing:-.04em}
 /* stanley-theme end */
 @media print{header.top,.hero,.filters,.tabs,.stbtns,footer,.timer,.acts{display:none!important}.panel{display:block!important}details.ms{display:none}body{background:#fff}.q{box-shadow:none;break-inside:avoid}}
