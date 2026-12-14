@@ -180,6 +180,11 @@ def main():
     from gen.assets import CSS, JS
     open(os.path.join(SITE, "style.css"), "w", encoding="utf-8").write(CSS)
     open(os.path.join(SITE, "app.js"), "w", encoding="utf-8").write(JS)
+    # opt-in auto-mark mode: its script and the Anthropic SDK it loads on demand
+    import shutil as _sh; _gd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen")
+    os.makedirs(os.path.join(SITE, "vendor"), exist_ok=True)
+    _sh.copy2(os.path.join(_gd, "automark.js"), os.path.join(SITE, "automark.js"))
+    _sh.copy2(os.path.join(_gd, "vendor", "anthropic-sdk.min.js"), os.path.join(SITE, "vendor", "anthropic-sdk.min.js"))
 
     files = official_files()
     man = os.path.join(OFFICIAL, "manifest.json")

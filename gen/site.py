@@ -51,7 +51,7 @@ def page(title, body, depth=0, active="", hero="", extra_head=""):
            ("practice.html", "Quick-fire", "practice"), ("search.html", "Search", "search"), ("spec.html", "Specification", "spec")]
     links = "".join(f'<a href="{r}{u}" class="{"on" if k == active else ""}">{t}</a>' for u, t, k in nav)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">{FAVICON}<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} · Edexcel A level Music</title><link rel="stylesheet" href="{r}style.css">{KATEX}{extra_head}<script src="{r}app.js"></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
+<title>{esc(title)} · Edexcel A level Music</title><link rel="stylesheet" href="{r}style.css">{KATEX}{extra_head}<script src="{r}app.js"></script><script src="{r}automark.js" data-subject="Edexcel A level Music" defer></script><script src="/StanleyStudyingSection/account.js" defer></script></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{r}index.html">{LOGO}<span>Edexcel Music · 9MU0</span></a>
 <nav class="main">{links}<button class="tbtn" id="themebtn" title="Light / dark">◐</button></nav></div></header>
 {hero}<main><div class="wrap">{body}</div></main>
