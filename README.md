@@ -9,6 +9,7 @@ The focus is Component 3, Appraising (the written exam); Components 1 (Performin
 python tools/fetch_edexcel.py                # Paper 3 papers, mark schemes, examiners' reports (June 2018 – June 2025, Oct 2020, Nov 2021, AS 2017-19), resource booklet
 python tools/past.py --crops --pdfdata     # split every paper into questions; crops + print data (always pass both flags)
 python build.py                            # whole site (add --no-pdf for a fast HTML-only build)
+python tools/context.py                   # after build.py: re-cut the questions in data/context.json so each shows its own scenario / insert page
 ```
 
 Preview: the `edxmus-site` launch configuration (port 8819).
