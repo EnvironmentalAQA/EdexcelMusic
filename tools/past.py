@@ -398,7 +398,7 @@ def regions(doc, start, stop, top_default=45, skip_blank=True):
     """start/stop = (page, y); stop None = to the end marker / document end."""
     out = []
     pn0, y0 = start
-    pn1, y1 = stop if stop else (min(pn0 + 6, len(doc) - 1), None)
+    pn1, y1 = stop if stop else (min(pn0 + 15, len(doc) - 1), None)
     for pn in range(pn0, pn1 + 1):
         page = doc[pn]
         ls = lines_of(page)
@@ -414,6 +414,16 @@ def regions(doc, start, stop, top_default=45, skip_blank=True):
         if ye - ys > 12:
             out.append((pn, ys, ye))
     return out
+
+
+def ms_tail(doc, regs):
+    """The last question has no next question to stop it: end at the transcript, grid or back page that follows the mark scheme."""
+    for i, (pn, _, _) in enumerate(regs):
+        t = re.sub(r"\s+", " ", doc[pn].get_text()).strip()
+        if i and (len(t) < 40 or re.search(r"Assessment objectives? (?:grid|mapping|coverage)|Copyright information", t, re.I)
+                  or re.search(r"Trans?cri?pt|^Pearson Education Limited|^Edexcel and BTEC|^Oxford Cambridge and RSA|^OCR \(|contact us", t[:400], re.I)):
+            return regs[:i]
+    return regs
 
 
 def render(doc, regs, path, x0=X0, x1=X1, zoom=1.5):
@@ -586,7 +596,7 @@ def main():
                         sp = (later[0][0], later[0][1] + 6) if later else None
                         mregs = regions(msdoc, st, sp, top_default=40, skip_blank=False)
                         if not later:   # last question: stop at the end of the table on its last page
-                            mregs = mregs[:4]
+                            mregs = ms_tail(msdoc, mregs)
                         if crops:
                             item["ms_img"] = f"{item['id']}-ms.png"
                             item["ms_size"] = render(msdoc, mregs, os.path.join(IMG, item["ms_img"]), x0=30, x1=msdoc[0].rect.width - 25, zoom=1.3)
